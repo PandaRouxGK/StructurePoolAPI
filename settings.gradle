@@ -11,4 +11,5 @@ rootProject.name = 'structure_pool_api'
 
 include 'common'
 include 'fabric'
-include 'neoforge'
+// NeoForge is not built for this 26.4.1 Fabric port.
+// include 'neoforge'

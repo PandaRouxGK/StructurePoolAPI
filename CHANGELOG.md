@@ -1,5 +1,6 @@
 # 1.3.0
 
+- Minecraft 26.4.1 support
 - Minecraft 26.3 support
 - Minecraft 26.2 support
 - Minecraft 26.1.2 support (Java 25).
